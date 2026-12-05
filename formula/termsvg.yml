@@ -1,5 +1,5 @@
 summary: A command-line tool to rcord, share and export your terminal as a animated SVG image
 webpage: https://github.com/MrMarble/termsvg
 version: 0.13.0
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-35-aarch64/releases/download/2026.11.26.1/termsvg-0.13.0-android-35-arm64-v8a.release.tar.xz
-bin-sha: e25fd8aa9555e76d7ed5285186d5d35af4f497d20eb32e68beaa6e835bc19e70
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-35-aarch64/releases/download/2026.12.05.1/termsvg-0.13.0-android-35-arm64-v8a.release.tar.xz
+bin-sha: b5410b5a96fd34b908fc164efa998c017c88be09567ebb10ded3cba771092e25

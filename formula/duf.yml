@@ -1,5 +1,5 @@
 summary: A better alternative to df(1)
 webpage: https://github.com/muesli/duf
 version: 0.9.1
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-35-aarch64/releases/download/2026.11.26.1/duf-0.9.1-android-35-arm64-v8a.release.tar.xz
-bin-sha: 2ae7728ebdabe53495229503b1c7218e57e49c9f8ed4ff8b8daea72a6c0592fd
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-35-aarch64/releases/download/2026.12.05.1/duf-0.9.1-android-35-arm64-v8a.release.tar.xz
+bin-sha: f422b130e7b7e533beeb0628be2ec02723bdcef0abfca96dc7cd5c92f44f5c81

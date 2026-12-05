@@ -1,5 +1,5 @@
 summary: A simple tool for calculation of IP networks
 webpage: https://kyberdigi.cz/projects/ipinfo/
 version: 1.2
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-35-aarch64/releases/download/2026.11.26.1/ipinfo-1.2-android-35-arm64-v8a.release.tar.xz
-bin-sha: 17dafcb206a1b24e1ac921d3c91f7a0e4885cc81f97767fb558e8b867aff34c6
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-35-aarch64/releases/download/2026.12.05.1/ipinfo-1.2-android-35-arm64-v8a.release.tar.xz
+bin-sha: e7f4c91a80b1f8d5f8f9a7f58f08f64b95efd82de0a56379a3d59beedbb8b681

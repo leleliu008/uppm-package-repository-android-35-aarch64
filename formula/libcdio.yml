@@ -1,5 +1,5 @@
 summary: Compact Disc Input and Control Library
 webpage: https://savannah.gnu.org/projects/libcdio/
 version: 2.4.0
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-35-aarch64/releases/download/2026.11.26.1/libcdio-2.4.0-android-35-arm64-v8a.release.tar.xz
-bin-sha: d7fc9f2dd177f5ad0efe6a89973028cb3ce89d3ee701daf441711bf951351067
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-35-aarch64/releases/download/2026.12.05.1/libcdio-2.4.0-android-35-arm64-v8a.release.tar.xz
+bin-sha: bdcd6a1339b9eb5d430d9e665f578f74dc91166b22ff6006337bb463abd44455

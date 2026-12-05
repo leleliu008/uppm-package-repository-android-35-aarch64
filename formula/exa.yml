@@ -1,5 +1,5 @@
 summary: Modern replacement for ls(1)
 webpage: https://the.exa.website
 version: 0.10.1
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-35-aarch64/releases/download/2026.11.26.1/exa-0.10.1-android-35-arm64-v8a.release.tar.xz
-bin-sha: 0880f483726a1d18993224fd4009974847c312afbdb3b4cc83c0089c8d1ee4a6
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-35-aarch64/releases/download/2026.12.05.1/exa-0.10.1-android-35-arm64-v8a.release.tar.xz
+bin-sha: eda4274e0743d661307660b406409e74d755c1e3b4f265721f90103e4e59fe7b

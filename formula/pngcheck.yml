@@ -1,5 +1,5 @@
 summary: Print info and check PNG, JNG, and MNG files
 webpage: http://www.libpng.org/pub/png/apps/pngcheck.html
 version: 4.0.1
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-35-aarch64/releases/download/2026.11.26.1/pngcheck-4.0.1-android-35-arm64-v8a.release.tar.xz
-bin-sha: 6e1bb87438a9951da71a50b7939ba778d72eaa74a0435fe602dcade2bb915660
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-35-aarch64/releases/download/2026.12.05.1/pngcheck-4.0.1-android-35-arm64-v8a.release.tar.xz
+bin-sha: e8c8621c2917b99b06974ec1c03108a2ce239b80f839bb11487df8bb2ea36f38

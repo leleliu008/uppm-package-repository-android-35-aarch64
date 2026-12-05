@@ -1,5 +1,5 @@
 summary: An embeddable Javascript engine with a focus on portability and compact footprint
 webpage: https://duktape.org/
 version: 2.7.0
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-35-aarch64/releases/download/2026.11.26.1/duktape-2.7.0-android-35-arm64-v8a.release.tar.xz
-bin-sha: 35314888d749ff86693f220c9e13d4195003fd910a371b8e95358f6b6fa9b7a8
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-35-aarch64/releases/download/2026.12.05.1/duktape-2.7.0-android-35-arm64-v8a.release.tar.xz
+bin-sha: 6759167c2049545c9fa0aa1bf6afa217f9796cb62a16878a77d5baf15ef0e525

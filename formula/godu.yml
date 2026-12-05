@@ -1,5 +1,5 @@
 summary: A simple utility to discover large files/folders
 webpage: https://github.com/viktomas/godu
 version: 1.5.2
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-35-aarch64/releases/download/2026.11.26.1/godu-1.5.2-android-35-arm64-v8a.release.tar.xz
-bin-sha: 4f476bc44663150e60a550112ce7b3a020e23a279519d167c09f1709b268001d
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-35-aarch64/releases/download/2026.12.05.1/godu-1.5.2-android-35-arm64-v8a.release.tar.xz
+bin-sha: 412f09eb311cbe696f80cfa71400598bae10edd3d5fa56ee060468a9a0804cfe

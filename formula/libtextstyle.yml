@@ -1,5 +1,5 @@
 summary: C library that provides an easy way to add styling to programs that produce output to a console or terminal emulator window
 webpage: https://www.gnu.org/software/gettext
 version: 1.0
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-35-aarch64/releases/download/2026.11.26.1/libtextstyle-1.0-android-35-arm64-v8a.release.tar.xz
-bin-sha: 92f56b020ac2e62a0f099e78b33f9e55e9b65cfb3edb064c05131d3f9df0759c
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-35-aarch64/releases/download/2026.12.05.1/libtextstyle-1.0-android-35-arm64-v8a.release.tar.xz
+bin-sha: 5f506c30f0c5a107bd1cb16a6ef2d6124969cd4f3a4c076db0b9c0956ac7f02e

@@ -1,5 +1,5 @@
 summary: ranger-like terminal file manager written in Rust
 webpage: https://github.com/kamiyaa/joshuto
 version: 0.9.9
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-35-aarch64/releases/download/2026.11.26.1/joshuto-0.9.9-android-35-arm64-v8a.release.tar.xz
-bin-sha: 8afe3c722f34b5d7b23a9a739e7577183ec72f18af2f339b557ff56c446bdb59
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-35-aarch64/releases/download/2026.12.05.1/joshuto-0.9.9-android-35-arm64-v8a.release.tar.xz
+bin-sha: 0b49fa2e7d0a3a7b6c87c6fc52e5a4b71266658c452de7ca4aaecab795672189

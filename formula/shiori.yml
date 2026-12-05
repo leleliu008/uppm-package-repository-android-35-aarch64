@@ -1,5 +1,5 @@
 summary: Simple bookmark manager built with Go
 webpage: https://github.com/go-shiori/shiori
 version: 1.8.0
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-35-aarch64/releases/download/2026.11.26.1/shiori-1.8.0-android-35-arm64-v8a.release.tar.xz
-bin-sha: e6e3c0826d93c67231203cee612a1340692282d3f5ee827f24ec19d8d096d981
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-35-aarch64/releases/download/2026.12.05.1/shiori-1.8.0-android-35-arm64-v8a.release.tar.xz
+bin-sha: cbde4a6bd071de8d484268d5f84d4cc31301af0f6590803f555d7080b4fafd20

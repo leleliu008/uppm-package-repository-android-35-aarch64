@@ -1,5 +1,5 @@
 summary: Language for creating big and scalable GraphQL server-side schemas
 webpage: https://gabotechs.github.io/graphqxl
 version: 0.40.2
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-35-aarch64/releases/download/2026.11.26.1/graphqxl-0.40.2-android-35-arm64-v8a.release.tar.xz
-bin-sha: 334ffcb269cd5f8742b230b31845b9390549dc5892a9614a9590f198067f2fdd
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-35-aarch64/releases/download/2026.12.05.1/graphqxl-0.40.2-android-35-arm64-v8a.release.tar.xz
+bin-sha: 394ebede6274cf815f66d4e61e4e4cb8c25356037b658b378de2579f37216a4a

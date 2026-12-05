@@ -1,5 +1,5 @@
 summary: Cartographic Projections Library
 webpage: https://proj.org/
 version: 9.9.0
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-35-aarch64/releases/download/2026.11.26.1/libproj-9.9.0-android-35-arm64-v8a.release.tar.xz
-bin-sha: f7f38f91b152d9cb0de5884c2fd3a49705c14b9a8f0e67978110e34214787b3b
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-35-aarch64/releases/download/2026.12.05.1/libproj-9.9.0-android-35-arm64-v8a.release.tar.xz
+bin-sha: 00c823dc4a0ba95f60539a26a1b335250bcd0166bb8b448022a810787f73be06

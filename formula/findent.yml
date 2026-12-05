@@ -1,5 +1,5 @@
 summary: Indent and beautify Fortran sources and generate dependency information
 webpage: https://www.ratrabbit.nl/ratrabbit/findent/index.html
 version: 4.4.3
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-35-aarch64/releases/download/2026.11.26.1/findent-4.4.3-android-35-arm64-v8a.release.tar.xz
-bin-sha: c814245926659570c6b3c3e1d2c6440cd08a44dedda35b86386a17118337584e
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-35-aarch64/releases/download/2026.12.05.1/findent-4.4.3-android-35-arm64-v8a.release.tar.xz
+bin-sha: 338701265900626eae30e6a8141c917612faf18726aabba325534b3d46347be1

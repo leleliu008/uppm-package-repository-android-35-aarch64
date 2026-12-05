@@ -1,5 +1,5 @@
 summary: Common error values for all GnuPG components
 webpage: https://www.gnupg.org/related_software/libgpg-error
-version: 1.61
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-35-aarch64/releases/download/2026.11.26.1/libgpg-error-1.61-android-35-arm64-v8a.release.tar.xz
-bin-sha: 795e3c2ac3857170404b06b25b342b166ce6e2d12c9342fbde62e00f08ba5fb6
+version: 1.62
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-35-aarch64/releases/download/2026.12.05.1/libgpg-error-1.62-android-35-arm64-v8a.release.tar.xz
+bin-sha: 061f887f285baf5c1414396674da7c45bb5ab8d237ff1ae9edb2d4705a16e1ce

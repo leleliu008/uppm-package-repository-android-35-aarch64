@@ -1,5 +1,5 @@
 summary: Blu-Ray disc playback library for media players like VLC
 webpage: https://www.videolan.org/developers/libbluray.html
 version: 1.5.0
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-35-aarch64/releases/download/2026.11.26.1/libbluray-1.5.0-android-35-arm64-v8a.release.tar.xz
-bin-sha: a212a88cac8be3299896bdf9da03501f216ac7be3a85bb9f68266c533ca45e6f
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-35-aarch64/releases/download/2026.12.05.1/libbluray-1.5.0-android-35-arm64-v8a.release.tar.xz
+bin-sha: 4b1bf93f937f1c1e660f3aa23eda3e078f867d1147e2b72194402ba415980330

@@ -1,5 +1,5 @@
 summary: Reimplementation of pkg-config
 webpage: https://github.com/pkgconf/pkgconf
 version: 3.0.11
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-35-aarch64/releases/download/2026.11.26.1/pkgconf-3.0.11-android-35-arm64-v8a.release.tar.xz
-bin-sha: 7748d89ad1996760209583501355028b3b691a8c28ce4d2b720d614cf2465680
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-35-aarch64/releases/download/2026.12.05.1/pkgconf-3.0.11-android-35-arm64-v8a.release.tar.xz
+bin-sha: 5b47a1972d74da8c193c8b2f3209fe2317e99669e1a16d2e72c3838a63afc095

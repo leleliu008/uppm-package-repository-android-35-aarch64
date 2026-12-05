@@ -1,5 +1,5 @@
 summary: A command-line tool to determine file types
 webpage: https://www.darwinsys.com/file
 version: 5.48
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-35-aarch64/releases/download/2026.11.26.1/file-5.48-android-35-arm64-v8a.release.tar.xz
-bin-sha: f39dd3b9b2bf99407f2a1d7ea23df2b34e405d69071a7d1825f07fcdb99137a0
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-35-aarch64/releases/download/2026.12.05.1/file-5.48-android-35-arm64-v8a.release.tar.xz
+bin-sha: d38cc09a1a7ab208e07cb128ccbbc9a718cefd5ab960d6414fc51a7851354131

@@ -1,5 +1,5 @@
 summary: A invoice generator
 webpage: https://github.com/maaslalani/invoice
 version: 0.1.0
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-35-aarch64/releases/download/2026.11.26.1/invoice-0.1.0-android-35-arm64-v8a.release.tar.xz
-bin-sha: 3bb688068cc71b81c738679f29dd9f0e04210acb209cd72316dc57d5c3aa3068
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-35-aarch64/releases/download/2026.12.05.1/invoice-0.1.0-android-35-arm64-v8a.release.tar.xz
+bin-sha: 90b76143cbcf2c4984b23a5b0fc1e099bd07500697eba049dc2fadfabd4fbcbf

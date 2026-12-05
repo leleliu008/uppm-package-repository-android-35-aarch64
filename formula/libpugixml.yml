@@ -1,5 +1,5 @@
 summary: Light-weight C++ XML processing library
 webpage: https://pugixml.org/
 version: 1.16
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-35-aarch64/releases/download/2026.11.26.1/libpugixml-1.16-android-35-arm64-v8a.release.tar.xz
-bin-sha: a52337705cd04f938b2deb581de8346d59bca4c13bb34064376e865025bb84b3
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-35-aarch64/releases/download/2026.12.05.1/libpugixml-1.16-android-35-arm64-v8a.release.tar.xz
+bin-sha: c23c0a4e101cc3ccd8821d0fb9abebe0f61a626c431b48ae5ff25e1e3b86fd35

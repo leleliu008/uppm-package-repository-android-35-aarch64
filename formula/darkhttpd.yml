@@ -1,5 +1,5 @@
 summary: A small static web server without CGI
 webpage: https://unix4lyfe.org/darkhttpd/
 version: 1.17
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-35-aarch64/releases/download/2026.11.26.1/darkhttpd-1.17-android-35-arm64-v8a.release.tar.xz
-bin-sha: 94baea1603220ee2cb15037bc1d0d620757d166702d6ae6debd2fe2655813f06
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-35-aarch64/releases/download/2026.12.05.1/darkhttpd-1.17-android-35-arm64-v8a.release.tar.xz
+bin-sha: 55b414efad2b60fa7297830439760af3fd7cab1c0dce232614d4816fa4af2b98

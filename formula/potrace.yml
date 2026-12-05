@@ -1,5 +1,5 @@
 summary: A command-line tool for converting bitmaps to vector graphics
 webpage: https://potrace.sourceforge.io/
 version: 1.16
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-35-aarch64/releases/download/2026.11.26.1/potrace-1.16-android-35-arm64-v8a.release.tar.xz
-bin-sha: d9a4f6104d187ff10e686d6bef6383949a7a912e8f7e5e2ac82059c94040d020
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-35-aarch64/releases/download/2026.12.05.1/potrace-1.16-android-35-arm64-v8a.release.tar.xz
+bin-sha: 35c5ac7a20d4b55bde556b976d505f6cbb00b7c197cbae5cf2257b316855e603

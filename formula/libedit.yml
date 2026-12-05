@@ -1,5 +1,5 @@
 summary: BSD-style licensed readline alternative
 webpage: https://thrysoee.dk/editline
 version: 3.1
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-35-aarch64/releases/download/2026.11.26.1/libedit-3.1-android-35-arm64-v8a.release.tar.xz
-bin-sha: c6740ee78df03d87a32ce6378590b2ba6f8430bbb887f06b5ec6facdd057a0f8
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-35-aarch64/releases/download/2026.12.05.1/libedit-3.1-android-35-arm64-v8a.release.tar.xz
+bin-sha: 918d384c525300a897b4fe24edd60b91918d1c7c66842a2022c62ef70c630455

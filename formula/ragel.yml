@@ -1,5 +1,5 @@
 summary: State machine compiler
 webpage: https://www.colm.net/open-source/ragel/
 version: 6.11
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-35-aarch64/releases/download/2026.11.26.1/ragel-6.11-android-35-arm64-v8a.release.tar.xz
-bin-sha: fb85c5022ed88f0400d2160fc437a7643275c9b1b0478b7fc59b98d68241b900
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-35-aarch64/releases/download/2026.12.05.1/ragel-6.11-android-35-arm64-v8a.release.tar.xz
+bin-sha: d752ac466f10ad5bb557fa8c8b56801720d85101802a4b1b1c4cffa5d9e7ae4c

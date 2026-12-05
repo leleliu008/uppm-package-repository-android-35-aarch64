@@ -1,5 +1,5 @@
 summary: A modern Git CLI
 webpage: https://github.com/chriswalz/bit
 version: 1.1.2
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-35-aarch64/releases/download/2026.11.26.1/bit-1.1.2-android-35-arm64-v8a.release.tar.xz
-bin-sha: 0ddceaae3caeb0c54777e7afd9689dbe39cc655c37c1fcb76547f5a1fe001280
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-35-aarch64/releases/download/2026.12.05.1/bit-1.1.2-android-35-arm64-v8a.release.tar.xz
+bin-sha: badf5a15ca8ae7ce4dba6fe1bfefd7d5e14c78ddd277e17dc98f47d618226afa

@@ -1,5 +1,5 @@
 summary: Apply a diff file to an original
 webpage: https://www.gnu.org/software/patch
 version: 2.8.1
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-35-aarch64/releases/download/2026.11.26.1/patch-2.8.1-android-35-arm64-v8a.release.tar.xz
-bin-sha: 32d6ec2342ee0f0970e94ec7c4973a55f5b44ddbd19da41a2d578d0af428c8ec
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-35-aarch64/releases/download/2026.12.05.1/patch-2.8.1-android-35-arm64-v8a.release.tar.xz
+bin-sha: c2ad76a592e4a476006b830860034e9c88edf873f43d362822e7ed54c727f905

@@ -1,5 +1,5 @@
 summary: A cross-platform TUI database management tool written in Go
 webpage: https://github.com/jorgerojas26/lazysql
 version: 0.7.0
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-35-aarch64/releases/download/2026.11.26.1/lazysql-0.7.0-android-35-arm64-v8a.release.tar.xz
-bin-sha: 5e0800a25d6404310a4cdad37de787cfecc53699db264ce593ed1ed124bbfb7d
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-35-aarch64/releases/download/2026.12.05.1/lazysql-0.7.0-android-35-arm64-v8a.release.tar.xz
+bin-sha: a3a6f24f2dbec102acab2f053c22a8b17215616e4d52cb70b30293b0a8ecd160

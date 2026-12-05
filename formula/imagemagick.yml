@@ -1,5 +1,5 @@
 summary: Tools and libraries to manipulate images in many formats
 webpage: https://imagemagick.org/
 version: 7.1.2.36
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-35-aarch64/releases/download/2026.11.26.1/imagemagick-7.1.2.36-android-35-arm64-v8a.release.tar.xz
-bin-sha: dc6fb9292289a8a1996ff69b70e03f7358e6ada211cb5b2c9141379cc0079555
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-35-aarch64/releases/download/2026.12.05.1/imagemagick-7.1.2.36-android-35-arm64-v8a.release.tar.xz
+bin-sha: 0c46e3952a94e89ec6d0cf9a39e3501f155366503b78cb1ae89f46f28214f58f

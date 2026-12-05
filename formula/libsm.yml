@@ -1,0 +1,5 @@
+summary: X.Org Session Management Library
+webpage: https://xorg.freedesktop.org/
+version: 1.2.6
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-35-aarch64/releases/download/2026.12.05.1/libsm-1.2.6-android-35-arm64-v8a.release.tar.xz
+bin-sha: 33bb5afcef2e7c8ad967ccf93f0643d79e591235573750ff6ceccbd9420b4cc9

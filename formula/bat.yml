@@ -1,5 +1,5 @@
 summary: Clone of cat(1) with syntax highlighting and Git integration
 webpage: https://github.com/sharkdp/bat
-version: 0.26.1
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-35-aarch64/releases/download/2026.11.26.1/bat-0.26.1-android-35-arm64-v8a.release.tar.xz
-bin-sha: 75d101321df11cb84bfa143220f1abc70b630e3c399540efefcb7cb55923b7ca
+version: 0.27.0
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-35-aarch64/releases/download/2026.12.05.1/bat-0.27.0-android-35-arm64-v8a.release.tar.xz
+bin-sha: a1a5614db9d555f43a7dba0e2e1ad9d9bce90ea0437c2cc15709cecd02929c76

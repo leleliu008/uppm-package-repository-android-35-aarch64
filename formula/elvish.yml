@@ -1,5 +1,5 @@
 summary: Friendly and expressive shell
 webpage: https://elv.sh/
 version: 0.21.0
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-35-aarch64/releases/download/2026.11.26.1/elvish-0.21.0-android-35-arm64-v8a.release.tar.xz
-bin-sha: 9bf93b59198d0a822344130c121a41b2edbe47f7bd3afd65a3f66ab62d4c11d0
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-35-aarch64/releases/download/2026.12.05.1/elvish-0.21.0-android-35-arm64-v8a.release.tar.xz
+bin-sha: 0f7043eae11f974297264417fa2162205ccbbd7b73fb5d33cfd3331fd492da01

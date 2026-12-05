@@ -1,5 +1,5 @@
 summary: A free and open source distributed version control system with speed and efficiency
 webpage: https://git-scm.com/
 version: 2.56.1
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-35-aarch64/releases/download/2026.11.26.1/git-2.56.1-android-35-arm64-v8a.release.tar.xz
-bin-sha: 315da45faff9b9bf10be15076557cc487ad2b79ae0f6015a11aeb6a7d7c8962e
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-35-aarch64/releases/download/2026.12.05.1/git-2.56.1-android-35-arm64-v8a.release.tar.xz
+bin-sha: 596361b07d3c04e01f96134635a922b2d1f47cc6daaee4560345e314c4669bab
