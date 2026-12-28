@@ -1,5 +1,5 @@
 summary: Show markdown documents on text terminals
 webpage: https://github.com/BIRSAx2/mdcat
-version: 2.20.2
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-35-aarch64/releases/download/2026.12.05.1/mdcat-2.20.2-android-35-arm64-v8a.release.tar.xz
-bin-sha: cb7327745be7e2bf70359e330e02dd7f8b7f335f1b5461b4ab5b8f6e66e18e4d
+version: 2.21.0
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-35-aarch64/releases/download/2026.12.28.1/mdcat-2.21.0-android-35-arm64-v8a.release.tar.xz
+bin-sha: d77fff4ff7d11cddd8346d166eb6726bd1dff5d5edf087fd9d6cc95b560d1b0f

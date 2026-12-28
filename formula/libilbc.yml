@@ -1,5 +1,5 @@
 summary: Packaged version of iLBC codec from the WebRTC project
 webpage: https://github.com/TimothyGu/libilbc
 version: 3.0.4
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-35-aarch64/releases/download/2026.12.05.1/libilbc-3.0.4-android-35-arm64-v8a.release.tar.xz
-bin-sha: ea2de32097e47f35e91382496630209da5100b7d0c49084ae2220cc40bcab7ef
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-35-aarch64/releases/download/2026.12.28.1/libilbc-3.0.4-android-35-arm64-v8a.release.tar.xz
+bin-sha: 0b154a58c86a4149fbbcd3f478188e3e146c3939bceb542bcf650747433cb943

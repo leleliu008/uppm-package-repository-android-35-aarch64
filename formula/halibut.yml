@@ -1,5 +1,5 @@
 summary: Yet another free document preparation system
 webpage: https://www.chiark.greenend.org.uk/~sgtatham/halibut/
 version: 1.3
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-35-aarch64/releases/download/2026.12.05.1/halibut-1.3-android-35-arm64-v8a.release.tar.xz
-bin-sha: 629b83123b222f0bf875b3316765d105a844e3175df8a25b76ff0c88e8eca31d
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-35-aarch64/releases/download/2026.12.28.1/halibut-1.3-android-35-arm64-v8a.release.tar.xz
+bin-sha: fc1047e653f10597e25c68df89aa8b9bbc0d27241fdb4ac97e891d53c308627a

@@ -1,5 +1,5 @@
 summary: Rsync for cloud storage
 webpage: https://rclone.org/
-version: 1.76.0
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-35-aarch64/releases/download/2026.12.05.1/rclone-1.76.0-android-35-arm64-v8a.release.tar.xz
-bin-sha: 129d646b780c0f6dda79bb040b227a92f015ab0457e1c44f520c8452fdc3d322
+version: 1.76.1
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-35-aarch64/releases/download/2026.12.28.1/rclone-1.76.1-android-35-arm64-v8a.release.tar.xz
+bin-sha: 4b1ba4919279823cc96f93e5a1f16b1741cfba75412e2a895d0279f01ff286f8

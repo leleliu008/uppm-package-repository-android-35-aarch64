@@ -1,5 +1,5 @@
 summary: Vector graphics library with cross-device output support
 webpage: https://cairographics.org/
 version: 1.18.6
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-35-aarch64/releases/download/2026.12.05.1/libcairo-1.18.6-android-35-arm64-v8a.release.tar.xz
-bin-sha: 0376f5a9e38a7515e2fa9be8a681b3b50c0876b71bccf2c76d3fef1b8109d208
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-35-aarch64/releases/download/2026.12.28.1/libcairo-1.18.6-android-35-arm64-v8a.release.tar.xz
+bin-sha: a1c9a9061ee7c827298d44d4a988518dde38a480e9a209d5111b1aac79417e6f

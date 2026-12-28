@@ -1,5 +1,5 @@
 summary: GNU version of the tar archiving utility
 webpage: https://www.gnu.org/software/tar
 version: 1.35
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-35-aarch64/releases/download/2026.12.05.1/gtar-1.35-android-35-arm64-v8a.release.tar.xz
-bin-sha: 8ae40516cc813df86cb3ee0b82dc866b866a95202dcf1753565625cbb996cbba
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-35-aarch64/releases/download/2026.12.28.1/gtar-1.35-android-35-arm64-v8a.release.tar.xz
+bin-sha: 4c916d302417988e21b0d32b3011e5794c8bccc430232801f0de7b0e834a165f

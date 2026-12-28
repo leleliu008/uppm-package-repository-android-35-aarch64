@@ -1,5 +1,5 @@
 summary: An extremely fast Python linter, written in Rust
 webpage: https://docs.astral.sh/ruff/
-version: 0.17.6
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-35-aarch64/releases/download/2026.12.05.1/ruff-0.17.6-android-35-arm64-v8a.release.tar.xz
-bin-sha: 8117074a8c521c099a37bd1ecbc4f5fd94a29bad0e67e5a0e86037bbd43e5b8a
+version: 0.17.8
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-35-aarch64/releases/download/2026.12.28.1/ruff-0.17.8-android-35-arm64-v8a.release.tar.xz
+bin-sha: 3b9f2f30ebeaa0ec0db62e787fa992d8dbf9ec0d3f549843980473665076fb40

@@ -1,0 +1,5 @@
+summary: Fully feature complete YAML parser and emitter
+webpage: https://github.com/pantoniou/libfyaml
+version: 0.9.6
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-35-aarch64/releases/download/2026.12.28.1/libfyaml-0.9.6-android-35-arm64-v8a.release.tar.xz
+bin-sha: 071cfae29b9a8385db6c93320cf8dfbddf71a690d9f6aea71e0f5ccecb6842c1

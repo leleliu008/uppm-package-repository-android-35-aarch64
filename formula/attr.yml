@@ -1,5 +1,5 @@
 summary: C library and utilities for Manipulating Filesystem Extended Attributes
 webpage: https://savannah.nongnu.org/projects/attr
 version: 2.5.2
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-35-aarch64/releases/download/2026.12.05.1/attr-2.5.2-android-35-arm64-v8a.release.tar.xz
-bin-sha: 6743cf890bfef7b0e360b171398d59832e9bcfc42125fecd22d784fec336ed7f
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-35-aarch64/releases/download/2026.12.28.1/attr-2.5.2-android-35-arm64-v8a.release.tar.xz
+bin-sha: a5893eae354f4a6befbe0d0d97df77786accf84ca695456a65e42e2580c2fd9f

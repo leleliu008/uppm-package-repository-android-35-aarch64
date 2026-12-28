@@ -1,5 +1,5 @@
 summary: A structural diff tool that compares files based on their syntax
 webpage: https://github.com/Wilfred/difftastic
 version: 0.72.0
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-35-aarch64/releases/download/2026.12.05.1/difftastic-0.72.0-android-35-arm64-v8a.release.tar.xz
-bin-sha: e1ca6180430a76d098c1916abe165fa6a4934aa30215632b68f7619d8b6b61f6
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-35-aarch64/releases/download/2026.12.28.1/difftastic-0.72.0-android-35-arm64-v8a.release.tar.xz
+bin-sha: 41081d536883383cee41bdf4538e5ba12bd8acdf6a52c7ff5ec8ede281e43462

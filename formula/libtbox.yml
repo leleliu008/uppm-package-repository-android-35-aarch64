@@ -1,5 +1,5 @@
 summary: A glib-like multi-platform c library
 webpage: https://tboox.org/
 version: 1.8.3
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-35-aarch64/releases/download/2026.12.05.1/libtbox-1.8.3-android-35-arm64-v8a.release.tar.xz
-bin-sha: 4485a8063bfff5c1d70fe12022c3f5084200fd3506c7b3b1fef740e51473a35f
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-35-aarch64/releases/download/2026.12.28.1/libtbox-1.8.3-android-35-arm64-v8a.release.tar.xz
+bin-sha: aa072e6e2f2b92be75375128d1cd189b6c880fb5a10ea0b0ffefc32b91427059

@@ -1,5 +1,5 @@
 summary: Extended crypt library for descrypt, md5crypt, bcrypt, and others
 webpage: https://github.com/besser82/libxcrypt
 version: 4.5.2
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-35-aarch64/releases/download/2026.12.05.1/libxcrypt-4.5.2-android-35-arm64-v8a.release.tar.xz
-bin-sha: bbe3d5a0c09f8dc0be134167e9c65e36ba7b830860020c82005c44faae013226
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-35-aarch64/releases/download/2026.12.28.1/libxcrypt-4.5.2-android-35-arm64-v8a.release.tar.xz
+bin-sha: 21017b40296e8d75360eb997dd64139f7be125103c9b3196b4fafa5f3c9b280e

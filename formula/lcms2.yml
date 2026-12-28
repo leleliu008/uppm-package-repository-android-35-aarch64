@@ -1,5 +1,5 @@
 summary: Color management engine supporting ICC profiles
 webpage: https://www.littlecms.com
 version: 2.20
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-35-aarch64/releases/download/2026.12.05.1/lcms2-2.20-android-35-arm64-v8a.release.tar.xz
-bin-sha: 25246ef05410664bf69225b76eb3212c40f7882533cad6f66c26a4cc4a4c7252
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-35-aarch64/releases/download/2026.12.28.1/lcms2-2.20-android-35-arm64-v8a.release.tar.xz
+bin-sha: 54ced602ccad5f5c9ef65dc5033eefe8dc36563fab0c5716d29ac4344944d47c

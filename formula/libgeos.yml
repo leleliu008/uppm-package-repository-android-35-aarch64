@@ -1,5 +1,5 @@
 summary: Geometry Engine
 webpage: https://trac.osgeo.org/geos
 version: 3.15.1
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-35-aarch64/releases/download/2026.12.05.1/libgeos-3.15.1-android-35-arm64-v8a.release.tar.xz
-bin-sha: 610daaa572d35ebcec3953054ed36b7465915756fe72ce5073833554594303af
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-35-aarch64/releases/download/2026.12.28.1/libgeos-3.15.1-android-35-arm64-v8a.release.tar.xz
+bin-sha: 766b73149f9e67460cdbe8b67700b202b9cf972c19777738bfb8b247c6b5fdef

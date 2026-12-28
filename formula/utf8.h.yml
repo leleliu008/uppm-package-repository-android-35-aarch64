@@ -1,5 +1,5 @@
 summary: single header utf8 string functions for C and C++
 webpage: https://github.com/sheredom/utf8.h
-version: 2026.12.05
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-35-aarch64/releases/download/2026.12.05.1/utf8.h-2026.12.05-android-aarch64.release.tar.xz
-bin-sha: a8677d3b73e42a070e8bc904cfbbb241f353ffefa5d15be078f996b5ea4548bd
+version: 2026.12.22
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-35-aarch64/releases/download/2026.12.28.1/utf8.h-2026.12.22-android-aarch64.release.tar.xz
+bin-sha: 2c470bcddf8c14bd64133a2bd122723b16454f395b59c3178daad808b9c2312d

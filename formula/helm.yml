@@ -1,5 +1,5 @@
 summary: Kubernetes package manager
 webpage: https://helm.sh/
-version: 4.3.2
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-35-aarch64/releases/download/2026.12.05.1/helm-4.3.2-android-35-arm64-v8a.release.tar.xz
-bin-sha: a43a5f7b29d96effec0a52737987dc7383781b77b6c2d544f4402018a5f9e9b5
+version: 4.3.3
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-35-aarch64/releases/download/2026.12.28.1/helm-4.3.3-android-35-arm64-v8a.release.tar.xz
+bin-sha: ee235f979e88222120b6956338bfa756f24cce6e5f83c75fe5abe9afae81c928

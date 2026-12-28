@@ -1,5 +1,5 @@
 summary: X.Org Interface to the X Window System protocol
 webpage: https://xorg.freedesktop.org/
 version: 1.17.0
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-35-aarch64/releases/download/2026.12.05.1/libxcb-1.17.0-android-35-arm64-v8a.release.tar.xz
-bin-sha: 84a3eeac7ccf20a39834540da5af1ac701179da7b22980541e645e18144db0f7
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-35-aarch64/releases/download/2026.12.28.1/libxcb-1.17.0-android-35-arm64-v8a.release.tar.xz
+bin-sha: 4b149e2d7b298f1ff571181072f0d5e10dfbae5d862d4655639924d4f71a4a4f

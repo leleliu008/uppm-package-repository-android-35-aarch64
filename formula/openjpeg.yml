@@ -1,5 +1,5 @@
 summary: A collection of tools for JPEG-2000 image manipulation
 webpage: https://www.openjpeg.org/
 version: 2.5.4
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-35-aarch64/releases/download/2026.12.05.1/openjpeg-2.5.4-android-35-arm64-v8a.release.tar.xz
-bin-sha: 939cb339691681c5072bae557b67531f935409c1bfac204a9fd84387d8fa15b5
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-35-aarch64/releases/download/2026.12.28.1/openjpeg-2.5.4-android-35-arm64-v8a.release.tar.xz
+bin-sha: 2f60c6e715b488652f21e46d701976c5c663cf028de54c089c5e998c171cd052

@@ -1,5 +1,5 @@
 summary: Cross-platform strong encryption and not detectable proxy. Zero-Configuration
 webpage: https://txthinking.github.io/brook/
 version: 20270101
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-35-aarch64/releases/download/2026.12.05.1/brook-20270101-android-35-arm64-v8a.release.tar.xz
-bin-sha: 6ddb8afcd92afee2931917aec3b199650c22a5444207d912fc87b446cac44528
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-35-aarch64/releases/download/2026.12.28.1/brook-20270101-android-35-arm64-v8a.release.tar.xz
+bin-sha: 660b867d704ade2eb61155523e802390e69cca79e878addf0f27d64b44551ebd

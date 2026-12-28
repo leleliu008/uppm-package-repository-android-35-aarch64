@@ -1,5 +1,5 @@
 summary: Okta federated identity for AWS CLI
 webpage: https://github.com/okta/okta-aws-cli
 version: 2.6.0
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-35-aarch64/releases/download/2026.12.05.1/okta-aws-cli-2.6.0-android-35-arm64-v8a.release.tar.xz
-bin-sha: 4f12b5c871091ac742dd8dae8f0a7e3919b28d3288d551617f0d8efb5196424b
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-35-aarch64/releases/download/2026.12.28.1/okta-aws-cli-2.6.0-android-35-arm64-v8a.release.tar.xz
+bin-sha: 81e8e44fa5dc3e1f35ada6b12957c5579cff5d76bf30ced026374363c1dda89e

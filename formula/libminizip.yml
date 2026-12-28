@@ -1,5 +1,5 @@
 summary: C library for zip/unzip via zLib
 webpage: https://www.winimage.com/zLibDll/minizip.html
 version: 1.4
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-35-aarch64/releases/download/2026.12.05.1/libminizip-1.4-android-35-arm64-v8a.release.tar.xz
-bin-sha: 5019ea702978358e3bff49bf4df3a8ef5d3abbcc57ebc37e10c89eda5bb091f2
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-35-aarch64/releases/download/2026.12.28.1/libminizip-1.4-android-35-arm64-v8a.release.tar.xz
+bin-sha: 09d48cde23d22f08e1b64162caa1a5f50ce8cb4e2906d81f095566e308b873c4

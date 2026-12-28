@@ -1,5 +1,5 @@
 summary: A very fast implementation of tldr in Rust
 webpage: https://github.com/tealdeer-rs/tealdeer
 version: 1.9.1
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-35-aarch64/releases/download/2026.12.05.1/tealdeer-1.9.1-android-35-arm64-v8a.release.tar.xz
-bin-sha: 02f5f324dcf0d64f47c957fd871f0a58c16a0256db3b4baedf840a176ad702df
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-35-aarch64/releases/download/2026.12.28.1/tealdeer-1.9.1-android-35-arm64-v8a.release.tar.xz
+bin-sha: 05e5cd6558bce6880054e411e8fa12701fa79e160176e68e177208ab8117a447

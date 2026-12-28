@@ -1,5 +1,5 @@
 summary: A command-line utility to convert all kinds of images to ANSI/Unicode characters
 webpage: https://hpjansson.org/chafa/
 version: 1.18.3
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-35-aarch64/releases/download/2026.12.05.1/chafa-1.18.3-android-35-arm64-v8a.release.tar.xz
-bin-sha: 4402a2cd74712551fad5bc034aadcd4cbf99ab2edfc7e5c3f5123ed89fc2c3f2
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-35-aarch64/releases/download/2026.12.28.1/chafa-1.18.3-android-35-arm64-v8a.release.tar.xz
+bin-sha: 428dc4b1f76024dc959a12e254adc6d5bc65fe0dbfb5e3ba8052dd1fe3411aff

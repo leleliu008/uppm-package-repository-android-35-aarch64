@@ -1,5 +1,5 @@
 summary: Prints a steam locomotive if you type sl instead of ls
 webpage: https://github.com/mtoyoda/sl
 version: 5.02
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-35-aarch64/releases/download/2026.12.05.1/sl-5.02-android-35-arm64-v8a.release.tar.xz
-bin-sha: 0043da805e38eddcb4ae11f0b7d2aa2c4ff6dad33dfc1d7414473b828e2dc1eb
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-35-aarch64/releases/download/2026.12.28.1/sl-5.02-android-35-arm64-v8a.release.tar.xz
+bin-sha: 4d188f1be85b7475f2aec6a873f4c08a65bdd3eece5d5c6e91ce19dd3439823f

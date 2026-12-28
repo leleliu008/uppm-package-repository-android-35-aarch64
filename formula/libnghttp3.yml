@@ -1,5 +1,5 @@
 summary: HTTP/3 library written in C
 webpage: https://github.com/ngtcp2/nghttp3
-version: 1.19.0
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-35-aarch64/releases/download/2026.12.05.1/libnghttp3-1.19.0-android-35-arm64-v8a.release.tar.xz
-bin-sha: 09990dc866d6f075b2115a9207fec130aa73f71622b0ef1e498a52560e4b63dd
+version: 1.20.0
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-35-aarch64/releases/download/2026.12.28.1/libnghttp3-1.20.0-android-35-arm64-v8a.release.tar.xz
+bin-sha: 5e2c6c7a5a89242eacedded4d1b343cdf606d55b4b31424ba4dcb9b415d99960

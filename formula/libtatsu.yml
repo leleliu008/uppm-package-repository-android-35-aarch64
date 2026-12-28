@@ -1,5 +1,5 @@
 summary: Library handling the communication with Apple's Tatsu Signing Server (TSS)
 webpage: https://libimobiledevice.org/
-version: 1.1.1
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-35-aarch64/releases/download/2026.12.05.1/libtatsu-1.1.1-android-35-arm64-v8a.release.tar.xz
-bin-sha: 0fbc0d0566fb728003d68b79df281ef25c8fa8079bb8e2d3ab7e3cde692dd8e4
+version: 1.2.0
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-35-aarch64/releases/download/2026.12.28.1/libtatsu-1.2.0-android-35-arm64-v8a.release.tar.xz
+bin-sha: 32bfa66ac76b41f792398be6fb0224061da6d9c3d7dd908b593766343e25dd5a

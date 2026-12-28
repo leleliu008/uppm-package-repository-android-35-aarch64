@@ -1,5 +1,5 @@
 summary: A simple terminal UI for both docker and docker-compose
 webpage: https://github.com/jesseduffield/lazydocker
 version: 0.25.2
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-35-aarch64/releases/download/2026.12.05.1/lazydocker-0.25.2-android-35-arm64-v8a.release.tar.xz
-bin-sha: 4d8583cbee3911e18defb56004ef6d10a2ddefadb733fcbe4130a49355e3bd8c
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-35-aarch64/releases/download/2026.12.28.1/lazydocker-0.25.2-android-35-arm64-v8a.release.tar.xz
+bin-sha: 29224d1d2bb592371d4b567fcfa1f792a472c42fab50271f30f3afb8c3eb1822

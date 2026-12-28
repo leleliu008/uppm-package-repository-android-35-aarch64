@@ -1,5 +1,5 @@
 summary: charset conversion library
 webpage: https://www.gnu.org/software/libiconv
 version: 1.19.1
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-35-aarch64/releases/download/2026.12.05.1/libiconv-1.19.1-android-35-arm64-v8a.release.tar.xz
-bin-sha: 7adff5b72e1776a0acfe71679d3822c3dae67b9168606bf98bb32309f7124603
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-35-aarch64/releases/download/2026.12.28.1/libiconv-1.19.1-android-35-arm64-v8a.release.tar.xz
+bin-sha: a2848cd05053e183aa3f3b4ee1b418a101fd7528354308a3fa4df01a529bcfc4

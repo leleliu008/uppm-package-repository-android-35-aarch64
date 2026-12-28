@@ -1,5 +1,5 @@
 summary: HTTP(S) server and reverse proxy, and IMAP/POP3 proxy server
 webpage: https://nginx.org/
-version: 1.31.10
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-35-aarch64/releases/download/2026.12.05.1/nginx-1.31.10-android-35-arm64-v8a.release.tar.xz
-bin-sha: 461c5d3fe7d905c17c88b4dbd92ea1fc7e2bf5f08934804583f2ea61d9d39332
+version: 1.31.11
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-35-aarch64/releases/download/2026.12.28.1/nginx-1.31.11-android-35-arm64-v8a.release.tar.xz
+bin-sha: 6557f4a342f1824be3cf5ef29bf090149339cbb31923bf98b8923048945d39f9

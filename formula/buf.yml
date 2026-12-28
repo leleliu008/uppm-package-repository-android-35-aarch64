@@ -1,5 +1,5 @@
 summary: New way of working with Protocol Buffers
 webpage: https://github.com/bufbuild/buf
 version: 1.76.0
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-35-aarch64/releases/download/2026.12.05.1/buf-1.76.0-android-35-arm64-v8a.release.tar.xz
-bin-sha: 72e2987bc666b54e9e9e7e9a4c0d55fbbb630261c1098d27a01e6a2a6a6a32f3
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-35-aarch64/releases/download/2026.12.28.1/buf-1.76.0-android-35-arm64-v8a.release.tar.xz
+bin-sha: 0e6420ec4d04534b8b1499450f30f70f632e302ca68e493c380c6cdbc2098add

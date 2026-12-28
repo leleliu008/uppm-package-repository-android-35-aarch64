@@ -1,5 +1,5 @@
 summary: Key-value storage library with ordered mapping
 webpage: https://github.com/google/leveldb
 version: 1.23
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-35-aarch64/releases/download/2026.12.05.1/libleveldb-1.23-android-35-arm64-v8a.release.tar.xz
-bin-sha: 3f1eec39a642573e6895f787b053e15e7906b4f4fb993d2fc559555ba988501d
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-35-aarch64/releases/download/2026.12.28.1/libleveldb-1.23-android-35-arm64-v8a.release.tar.xz
+bin-sha: 79aefea6cd0c274bee9fa942d1fa07e9a9846e4db5b2c44e2a2ab59424d367fc

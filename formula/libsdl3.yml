@@ -1,5 +1,5 @@
 summary: A cross-platform development library designed to provide low level access to audio, keyboard, mouse, joystick, and graphics hardware via OpenGL and Direct3D
 webpage: https://www.libsdl.org/
 version: 3.4.22
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-35-aarch64/releases/download/2026.12.05.1/libsdl3-3.4.22-android-35-arm64-v8a.release.tar.xz
-bin-sha: a3782ac5f0e1d4ecadee9cb31679b3915e98e9d68d9671b75446be60963966a2
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-35-aarch64/releases/download/2026.12.28.1/libsdl3-3.4.22-android-35-arm64-v8a.release.tar.xz
+bin-sha: 00dfa06dd874a766ff8b2108502d624f719c0c63f9ea726e3121dafd3cd3b6a0

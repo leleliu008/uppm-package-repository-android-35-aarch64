@@ -1,5 +1,5 @@
 summary: C++ class libraries for building network and internet-based applications
 webpage: https://pocoproject.org/
 version: all
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-35-aarch64/releases/download/2026.12.05.1/poco-all-android-35-arm64-v8a.release.tar.xz
-bin-sha: 27cc3181f6c39b40a9c13c9bb55d73f1519c4bfda665dc75f0f55c8a65b84f8b
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-35-aarch64/releases/download/2026.12.28.1/poco-all-android-35-arm64-v8a.release.tar.xz
+bin-sha: 64e4647454683fa9e0ce3fc038cebc3eb01490131bb5006916fb4a7a8a33adf6

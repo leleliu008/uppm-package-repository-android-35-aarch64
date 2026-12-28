@@ -1,5 +1,5 @@
 summary: Cargo plugin to generate list of all licenses for a crate
 webpage: https://github.com/EmbarkStudios/cargo-about
 version: 0.9.3
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-35-aarch64/releases/download/2026.12.05.1/cargo-about-0.9.3-android-35-arm64-v8a.release.tar.xz
-bin-sha: 12e2822598a6f2da89ad13fc196fe62b79233c7a94aaa2f7c13d5e666fdb3a6e
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-35-aarch64/releases/download/2026.12.28.1/cargo-about-0.9.3-android-35-arm64-v8a.release.tar.xz
+bin-sha: c757c8b491978525cba508f333b83d4735cbcbc342ce59f4fb7fed93b1fb46e0

@@ -1,5 +1,5 @@
 summary: Multi-platform, multi-architecture disassembly framework
 webpage: https://www.capstone-engine.org/
 version: 5.0.9
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-35-aarch64/releases/download/2026.12.05.1/libcapstone-5.0.9-android-35-arm64-v8a.release.tar.xz
-bin-sha: 3afc6402bd6d349224517b03063f4e3465425726860841293ed4983b7777270f
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-35-aarch64/releases/download/2026.12.28.1/libcapstone-5.0.9-android-35-arm64-v8a.release.tar.xz
+bin-sha: bfc6c3a7c94a71f0159e0e3281033ec667fa5b1eac0d22ce407b78d510553376

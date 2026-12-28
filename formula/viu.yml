@@ -1,5 +1,5 @@
 summary: A simple terminal image viewer written in Rust
 webpage: https://github.com/atanunq/viu
-version: 1.6.1
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-35-aarch64/releases/download/2026.12.05.1/viu-1.6.1-android-35-arm64-v8a.release.tar.xz
-bin-sha: ca3821239f9b913bb2313a62514602dffdc55dd78560ec4a2e5a8b2e5147d8f4
+version: 1.8.0
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-35-aarch64/releases/download/2026.12.28.1/viu-1.8.0-android-35-arm64-v8a.release.tar.xz
+bin-sha: 888c508d278911ce7f2e74674d6d4ea2298dda6ae908751900177bcc92f590b2

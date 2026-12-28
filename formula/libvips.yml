@@ -1,5 +1,5 @@
 summary: A fast image processing library with low memory needs
 webpage: https://github.com/libvips/libvips
 version: 8.19.0
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-35-aarch64/releases/download/2026.12.05.1/libvips-8.19.0-android-35-arm64-v8a.release.tar.xz
-bin-sha: f7c018c6393c704e5504ec9e2da9d25aab56affd34b9d8917e46c6308c64c394
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-35-aarch64/releases/download/2026.12.28.1/libvips-8.19.0-android-35-arm64-v8a.release.tar.xz
+bin-sha: c11df4434c6bd76a9780d8665c1907cf5c689b78da0c6ec41999b7a7be1a7ae8

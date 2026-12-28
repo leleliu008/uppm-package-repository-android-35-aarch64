@@ -1,5 +1,5 @@
 summary: grep with Perl-compatible regular expressions
 webpage: https://www.pcre.org/
 version: 10.49
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-35-aarch64/releases/download/2026.12.05.1/pcre2grep-10.49-android-35-arm64-v8a.release.tar.xz
-bin-sha: d6f90a8849646ad57d812c5f978dcb718c9bd26edb2db4ddb4e9968198b2e0e4
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-35-aarch64/releases/download/2026.12.28.1/pcre2grep-10.49-android-35-arm64-v8a.release.tar.xz
+bin-sha: 28bd52a76884208fe8f99f67439fc29cd8abfd511bee42967b258fd5f1eb781e

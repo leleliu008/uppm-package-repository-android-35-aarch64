@@ -1,5 +1,5 @@
 summary: A collection of utilities able to process any combination of compressed and uncompressed files transparently
 webpage: https://www.nongnu.org/zutils/zutils.html
 version: 1.15
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-35-aarch64/releases/download/2026.12.05.2/zutils-1.15-android-35-arm64-v8a.release.tar.xz
-bin-sha: 09c9b5cec8f6ce47fbe3051d2520355b6fa5f35760bfa47d925f44fae4916808
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-35-aarch64/releases/download/2026.12.28.2/zutils-1.15-android-35-arm64-v8a.release.tar.xz
+bin-sha: 76b06a228c28c49dd0499db1356066fba1681fb19f0322b9b32b8f5304e3deb6
